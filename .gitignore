@@ -1,0 +1,6 @@
+db/*.duckdb
+db/*.duckdb.wal
+raw/
+.Rhistory
+.RData
+.Rproj.user
