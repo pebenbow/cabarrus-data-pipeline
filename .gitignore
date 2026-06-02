@@ -1,6 +1,8 @@
 db/*.duckdb
 db/*.duckdb.wal
 raw/
+exports/
+_run_tract_pipeline_files/
 .Rhistory
 .RData
 .Rproj.user

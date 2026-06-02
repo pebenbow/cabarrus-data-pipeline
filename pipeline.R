@@ -1,13 +1,43 @@
 library(here)
 
 message("=== cabarrus-data-pipeline ===")
-message("Step 1/3: ingest")
+
+message("--- Population ---")
+message("Step 1: ingest/census_population.R")
 source(here("ingest/census_population.R"))
-
-message("Step 2/3: transform")
+message("Step 2: ingest/census_time_series.R")
+source(here("ingest/census_time_series.R"))
+message("Step 3: transform/population.R")
 source(here("transform/population.R"))
-
-message("Step 3/3: export")
+message("Step 4: export/population.R")
 source(here("export/population.R"))
+message("Step 5: ingest/census_tract_population.R")
+source(here("ingest/census_tract_population.R"))
+message("Step 6: transform/tract_population.R")
+source(here("transform/tract_population.R"))
+
+message("--- Schools ---")
+message("Step 7: ingest/schools.R")
+source(here("ingest/schools.R"))
+
+message("--- Housing ---")
+message("Step 8: ingest/housing_acs.R")
+source(here("ingest/housing_acs.R"))
+message("Step 9: transform/housing.R")
+source(here("transform/housing.R"))
+message("Step 10: export/housing.R")
+source(here("export/housing.R"))
+
+message("--- Land Cover ---")
+message("Step 11: ingest/cdl_landcover.R")
+source(here("ingest/cdl_landcover.R"))
+message("Step 12: export/cdl_landcover.R")
+source(here("export/cdl_landcover.R"))
+
+message("--- NLCD Land Cover ---")
+message("Step 13: ingest/nlcd_landcover.R")
+source(here("ingest/nlcd_landcover.R"))
+message("Step 14: export/nlcd_landcover.R")
+source(here("export/nlcd_landcover.R"))
 
 message("=== Pipeline complete ===")
